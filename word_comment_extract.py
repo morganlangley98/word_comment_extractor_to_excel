@@ -7,7 +7,7 @@ import pythoncom
 
 # --- CONFIGURATION ---
 # MAKE SURE NOT in your Downloads folder
-WORD_FILE_PATH = r"C:\Users\MorganLangley\Documents\word_comment_extraction\20251106_BESAP_vKB_Initial Review.docx"
+WORD_FILE_PATH = "input_word.docx"
 EXCEL_FILE_NAME = "comment_data_export.xlsx"
 
 # ---------------------
