@@ -2,7 +2,6 @@ import fitz
 
 pdf_path = r"input.pdf"
 output_path = r"output.png"
-desired_dpi = 600
 
 try:
     doc = fitz.open(pdf_path)
